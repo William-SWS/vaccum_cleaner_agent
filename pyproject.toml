@@ -1,0 +1,23 @@
+[project]
+name = "vacuum-cleaner-agent"
+version = "0.1.0"
+description = "Agentes reativo simples e baseado em modelos para o ambiente de tarefas do aspirador de po"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "mkdocs",
+    "mkdocs-material",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
